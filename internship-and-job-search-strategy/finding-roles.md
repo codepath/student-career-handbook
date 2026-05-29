@@ -22,6 +22,7 @@ The following sites have listings for internships and co-ops:
 * [Indeed](https://www.indeed.com/q-Software-Development-Coop-Intern-jobs.html)
 * [ZipRecruiter](https://www.ziprecruiter.com/Jobs/Software-Engineer-Co-Op)
 * [SimplyHired](https://www.simplyhired.com/search?q=Software+Engineering+Co+Op&l=)
+* [Hanzilla Jobs](https://jobs.hanzilla.co/internships/) - Daily-updated Canadian internships, co-ops, new-grad, junior, and entry-level roles across tech, engineering, business, finance, sciences, arts, and other fields.
 
 You can start by listing all the companies whose products you used or enjoyed, and then searching “software engineering intern” on the sites and sifting through those listings for companies or posts that sounds interesting.
 
